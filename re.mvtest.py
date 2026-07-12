@@ -7,15 +7,15 @@ import cv2
 import numpy as np
 import json
 
-#exe_dir = sys.executable
-#thisdir0 = os.path.realpath(exe_dir)
+exe_dir = sys.executable
+thisdir0 = os.path.realpath(exe_dir)
 
-thisdir0 = 'C:\\Program Files (x86)\\1interesting\\z\\gde\\BINgrOS启动\\1111111111.py'
+
 
 
 def get_input():
     window = tk.Tk()
-    label = tk.Label(window, text="请输入数字，输入st进入设置界面。\n 0:猪中校歌 \n 1:ぱぴぷぴぷぴぱ \n 2:青芽 \n 3:KING \n 4:アイドル \n 5:恋爱サーキュレーション \n 6:一梦千宵 \n 7:使一颗心免于哀伤 \n 8:インドア系ならトラックメイカー \n 9.あの世行きのバスに乗ってさらば。 \n 10:Terrasphere \n 114514:今年も「雪降り、メリクリ」目指して頑張ります！！")
+    label = tk.Label(window, text="请输入数字，输入st进入设置界面。\n 1:ぱぴぷぴぷぴぱ \n 2:青芽 \n 3:KING \n 4:アイドル \n 5:恋爱サーキュレーション \n 6:一梦千宵 \n 7:使一颗心免于哀伤 \n 8:インドア系ならトラックメイカー \n 9.あの世行きのバスに乗ってさらば。 \n 10:Terrasphere \n 114514:今年も「雪降り、メリクリ」目指して頑張ります！！")
     label.pack()
     entry = tk.Entry(window)
     entry.pack()
