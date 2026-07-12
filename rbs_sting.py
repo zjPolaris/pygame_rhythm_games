@@ -16,11 +16,10 @@ import json
 
 exe_dir = sys.executable
 thisdir0 = os.path.realpath(exe_dir)
-#thisdir0 = "C:\\Users\\hp\\Desktop\\新建文件夹\\111111111111"
 autoctrl=False
 def get_input():
     window = tk.Tk()
-    label = tk.Label(window, text='请输入数字:\n 0:猪中校歌 \n 1:ぱぴぷぴぷぴぱ \n 2:青芽 \n 3:KING \n 4:アイドル \n 5:恋爱サーキュレーション \n 6:一梦千宵 \n 114514:今年も「雪降り、メリクリ」目指して頑張ります！！')
+    label = tk.Label(window, text='请输入数字:\n 1:ぱぴぷぴぷぴぱ \n 2:青芽 \n 3:KING \n 4:アイドル \n 5:恋爱サーキュレーション \n 6:一梦千宵 \n 114514:今年も「雪降り、メリクリ」目指して頑張ります！！')
     label.pack()
     entry = tk.Entry(window)
     entry.pack()
